@@ -110,8 +110,8 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · SciPy · Scikit-learn · i
 
 | Member | Name | Algorithm | Additional part |
 | --- | --- | --- | --- |
-| 1 | Sadeem Mohsen | K-Means, MiniBatch K-Means | |
-| 2 | Salma Mohamed Awad | Birch | EDA |
+| 1 | Salma Mohamed Awad | K-Means, MiniBatch K-Means | |
+| 2 | Sadeem Mohsen| Birch | EDA |
 | 3 | Kareem Ashraf | Spectral | Data cleaning |
 | 4 | Mohamed Alaa | HDBSCAN | Preprocessing |
 | 5 | Omar Mohamed | DBSCAN | GUI |
