@@ -113,12 +113,8 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · SciPy · Scikit-learn · i
 | 1 | Salma Mohamed Awad | K-Means, MiniBatch K-Means | |
 | 2 | Sadeem Mohsen| Birch | EDA |
 | 3 | Kareem Ashraf | Spectral | Data cleaning |
-| 4 | Mohamed Alaa | HDBSCAN | Preprocessing |
-| 5 | Omar Mohamed | DBSCAN | GUI |
+| 4 | Omar Mohamed | HDBSCAN | Preprocessing |
+| 5 | Salma Islam | DBSCAN | GUI |
 | 6 | Ali Ahmed | Agglomerative | Model comparison |
-| 7 | Salma Islam | GMM | Cluster interpretation |
+| 7 | Mohamed Alaa | GMM | Cluster interpretation |
 
-## ⚠️ Limitations
-
-- The separation between the two clusters is moderate (Silhouette about 0.43).
-- The extended dataset covers 2021 to 2025 and appears to be an extended version of the original data, so results should be read with that in mind.
